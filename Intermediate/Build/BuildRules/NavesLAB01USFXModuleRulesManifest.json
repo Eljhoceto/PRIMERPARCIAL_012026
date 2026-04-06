@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\UNREALENGINE\\NavesLAB01USFX-master\\Source\\NavesLAB01USFX\\NavesLAB01USFX.Build.cs",
+		"C:\\UNREALENGINE\\NavesLAB01USFX-master\\Source\\NavesLAB01USFX.Target.cs",
+		"C:\\UNREALENGINE\\NavesLAB01USFX-master\\Source\\NavesLAB01USFXEditor.Target.cs"
+	],
+	"EngineVersion": "4.27.2"
+}

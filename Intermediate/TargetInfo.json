@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "NavesLAB01USFX",
+			"Path": "C:\\UNREALENGINE\\NavesLAB01USFX-master\\Source\\NavesLAB01USFX.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "NavesLAB01USFXEditor",
+			"Path": "C:\\UNREALENGINE\\NavesLAB01USFX-master\\Source\\NavesLAB01USFXEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}
